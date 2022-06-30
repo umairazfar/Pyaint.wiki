@@ -17,4 +17,4 @@ Keep the code as dynamic as possible
 13. Saving and loading images in JPG and PNG format
 14. Showing color gradient of the most common colors in the toolbar below
 15. Defining your own color based on RGB value with a text box
-16. Smaller color buttons in the toolbar below and increasing thie count
+16. Smaller color buttons in the toolbar below and increasing their count **(completed by Umair Azfar Khan)**
