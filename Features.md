@@ -1,3 +1,6 @@
+# The main rule for adding any feature
+Keep the code as dynamic as possible
+
 # Features to be added
 1. Tooltip at bottom left that tracks mouse position and returns information about buttons when hovered **(completed by Umair Azfar Khan)**
 2. A button showing the currently selected foreground color on bottom left, right next to the tooltip text **(completed by Umair Azfar Khan)**
