@@ -5,8 +5,8 @@ Keep the code as dynamic as possible
 1. Tooltip at bottom left that tracks mouse position and returns information about buttons when hovered **(completed by Umair Azfar Khan)**
 2. A button showing the currently selected foreground color on bottom left, right next to the tooltip text **(completed by Umair Azfar Khan)**
 3. A toolbar on right hand side containing new buttons
-4. Bigger drawing cursor
-5. Bigger erasing cursor
+4. Bigger drawing cursor **(completed by Umair Azfar Khan)**
+5. Bigger erasing cursor **(completed by Umair Azfar Khan)**
 6. Drawing line
 7. Drawing polyline
 8. Drawing polygon
@@ -18,3 +18,4 @@ Keep the code as dynamic as possible
 14. Showing color gradient of the most common colors in the toolbar below
 15. Defining your own color based on RGB value with a text box
 16. Smaller color buttons in the toolbar below and increasing their count **(completed by Umair Azfar Khan)**
+17. Create buttons on the right toolbar for selecting brush size
