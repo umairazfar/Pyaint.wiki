@@ -24,6 +24,7 @@ Keep the code as dynamic as possible
 
 ## Quality of Life
 
+* Change application icon
 * Undo and redo functionality
 * Changing cursor to appropriate tool when the tool is selected
 * Saving and loading files with drawing content
