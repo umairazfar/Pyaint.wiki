@@ -7,10 +7,10 @@ Keep the code as dynamic as possible
 
 * Tooltip at bottom left that tracks mouse position and returns information about buttons when hovered **(completed by Umair Azfar Khan)**
 * A button showing the currently selected foreground color on bottom left, right next to the tooltip text **(completed by Umair Azfar Khan)**
-* A toolbar on right hand side containing new buttons
+* A toolbar on right hand side containing new buttons **(completed by Hadiya Aamir)**
 * Showing color gradient of the most common colors in the toolbar below
 * Smaller color buttons in the toolbar below and increasing their count **(completed by Umair Azfar Khan)**
-* Create buttons on the right toolbar for selecting brush size
+* Create buttons on the right toolbar for selecting brush size **(completed by Hadiya Aamir)**
 * Having a button to switch between gradient colors and common colors
 
 ## Drawing
