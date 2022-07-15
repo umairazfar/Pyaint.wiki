@@ -12,11 +12,15 @@ Keep the code as dynamic as possible
 * Smaller color buttons in the toolbar below and increasing their count **(completed by Umair Azfar Khan)**
 * Create buttons on the right toolbar for selecting brush size **(completed by Hadiya Aamir)**
 * Having a button to switch between gradient colors and common colors
+* Selected Brush size has a thicker outline **(completed by Hadiya Aamir)**
+* There needs to be a button to turn grid on or off
+* There needs to be a way to increase and decrease the size of the grid
 
 ## Drawing
 
 * Bigger drawing cursor **(completed by Umair Azfar Khan)**
 * Bigger erasing cursor **(completed by Umair Azfar Khan)**
+* Circular brush shape needs to be added
 * Drawing line
 * Drawing polyline
 * Drawing polygon
