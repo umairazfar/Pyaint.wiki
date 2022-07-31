@@ -25,6 +25,7 @@ Keep the code as dynamic as possible
 * Drawing polyline
 * Drawing polygon
 * Drawing basic shapes like cursor, rectangle, pentagon, hexagon, star or any other shape
+* Bucket fill button and feature needs to be added **(completed by Shehzad Aslam)**
 
 ## Quality of Life
 
