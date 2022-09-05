@@ -26,6 +26,10 @@ Keep the code as dynamic as possible
 * Drawing polygon
 * Drawing basic shapes like cursor, rectangle, pentagon, hexagon, star or any other shape
 * Bucket fill button and feature needs to be added **(completed by Shehzad Aslam)**
+* Move Bucket button to the right sidebar
+* Add a border to bucket when it is selected
+* Let the bucket icon show what color has been selected (might beed to redraw the icon)
+* Hovering over the bucket icon should show the tool-tip on bottom left
 
 ## Quality of Life
 
