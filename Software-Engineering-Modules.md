@@ -1,18 +1,24 @@
-# Creating Shapes
+# 1. Creating Shapes
 * triangle
 * square
 * rectangle
 * polygon starting from 5 points to 20
 * star
-* circle
-* Bezier Curves
 * diamond
 * free draw
 * edge thickness
 * fill or empty shape
 * draggin to move shapes and making them bigger
 
-# Color palate
+# 2. Creating Curves and Circles
+* circle
+* Bezier Curves
+* Creating arcs
+* Creating B-Splines
+* Creating heart shape
+* Line thickness, dotted lines
+
+# 3. Color palate
 * Choosing foreground and background colors
 * Gradients
 * Creating your own palettes and saving them
@@ -24,13 +30,13 @@
 * Zoom feature for color picking
 * Dark and Light Themes
 
-# Redo/Undo and history
+# 4. Redo/Undo and history
 * All actions performed by the user can be undone and redone
 * A history of all the actions done
 * A timed animation that slowly shows what was done that led to the final scene
 * Might require the inclusion of command pattern
 
-# Brushes, Lines and Arrows
+# 5. Brushes, Lines and Arrows
 * Straight lines
 * Dotted lines
 * Arrows
@@ -42,4 +48,22 @@
 * Pencil tool
 * Pen tool
 
+# 6. Loading and Editing Images
+* Load image on screen
+* Stretch, scale, flip and rotate image
+* Edit image using different filters
+* Save the drawing as an image
+* Save in different formats
 
+# 7. Text
+* Writing text on screen
+* changing text font
+* changing text size
+* changing text color
+* rotating, scaling and flipping text
+
+# 8. Layers
+* Add/Remove Layers
+* Moving layers up and down
+* Making layers visible/invisible
+* Merging layers into one
