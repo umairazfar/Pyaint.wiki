@@ -15,6 +15,8 @@ Keep the code as dynamic as possible
 * Selected Brush size has a thicker outline **(completed by Hadiya Aamir)**
 * There needs to be a button to turn grid on or off
 * There needs to be a way to increase and decrease the size of the grid
+* Hovering over the buttons should show the tool-tip on bottom left **(Needs to be done by every developer)**
+* Brush button added to the bottom bar **(completed by Mirza Bilal Baig)**
 
 ## Drawing
 
@@ -29,7 +31,6 @@ Keep the code as dynamic as possible
 * Move Bucket button to the right sidebar
 * Add a border to bucket when it is selected
 * Let the bucket icon show what color has been selected (might beed to redraw the icon)
-* Hovering over the bucket icon should show the tool-tip on bottom left
 
 ## Quality of Life
 
