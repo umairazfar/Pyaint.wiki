@@ -40,3 +40,4 @@ Keep the code as dynamic as possible
 * Saving and loading files with drawing content
 * Saving and loading images in JPG and PNG format
 * Defining your own color based on RGB value with a text box
+* right click needs to diable the current selection and default to brush
